@@ -1,1 +1,2 @@
-instagrapi>=2.0
+python-telegram-bot>=21.0
+instagrapi @ git+https://github.com/subzeroid/instagrapi.git
